@@ -1,0 +1,17 @@
+[
+  {
+    "query": "When does peak volume occur on the Blue Loop?",
+    "answer": "Peak volume window is 07:20-08:50 and 17:10-18:40. (Page: 1)",
+    "source_document": "metro_field_notes.pdf"
+  },
+  {
+    "query": "What is the average delay on wet days?",
+    "answer": "Average delay on wet days is 3.4 minutes. (Page: 2)",
+    "source_document": "metro_field_notes.pdf"
+  },
+  {
+    "query": "Which zones were impacted by the outage?",
+    "answer": "Impacted zones were Harbor Line stops 5-9. (Page: 1)",
+    "source_document": "incident_briefing.pdf"
+  }
+]

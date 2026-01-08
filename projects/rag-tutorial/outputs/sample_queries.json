@@ -1,0 +1,17 @@
+[
+  {
+    "query": "How many credits does each player start with?",
+    "answer": "Each player starts with 40 credits. (Page: 1)",
+    "source_document": "board_game_digest.pdf"
+  },
+  {
+    "query": "What triggers endgame?",
+    "answer": "Endgame triggers when the deck has 6 or fewer cards. (Page: 2)",
+    "source_document": "board_game_digest.pdf"
+  },
+  {
+    "query": "What are the library hours?",
+    "answer": "Library hours are 08:00-22:00. (Page: 1)",
+    "source_document": "campus_guide.pdf"
+  }
+]

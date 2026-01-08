@@ -1,0 +1,17 @@
+[project]
+name = "rag-bot"
+version = "0.1.0"
+description = "PDF-first RAG assistant with citations and FAISS indexing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "langchain>=0.3.7",
+    "langchain-community>=0.3.7",
+    "langchain-core>=0.3.21",
+    "langchain-openai>=0.2.8",
+    "langchain-text-splitters>=1.0.0",
+    "pymupdf>=1.26.5",
+    "pypdf>=6.1.3",
+    "rank-bm25>=0.2.2",
+]

@@ -1,0 +1,17 @@
+{
+  "collection": "rag-tutorial-synthetic",
+  "documents": [
+    {
+      "file": "board_game_digest.pdf",
+      "title": "Board Game Rules Digest: Metro Loop",
+      "pages": 3,
+      "summary": "Fictional rulebook excerpts and scoring notes."
+    },
+    {
+      "file": "campus_guide.pdf",
+      "title": "Campus Guide: North and South Districts",
+      "pages": 2,
+      "summary": "Operational notes on hours, shuttles, and facilities."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "cohort_size": 120,
+  "days_per_subject": 30,
+  "coverage_bands": [
+    {
+      "band": "90-100%",
+      "mae": 0.18,
+      "ccc": 0.92,
+      "variance": 0.04
+    },
+    {
+      "band": "75-90%",
+      "mae": 0.24,
+      "ccc": 0.86,
+      "variance": 0.06
+    },
+    {
+      "band": "60-75%",
+      "mae": 0.33,
+      "ccc": 0.78,
+      "variance": 0.09
+    },
+    {
+      "band": "45-60%",
+      "mae": 0.47,
+      "ccc": 0.64,
+      "variance": 0.14
+    }
+  ]
+}

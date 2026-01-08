@@ -1,0 +1,92 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 270 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 720 Td
+(Board Game Rules Digest: Metro Loop) Tj
+T*
+(Players build routes between districts.) Tj
+T*
+(Each player starts with 5 tickets and 40 credits.) Tj
+T*
+(Long route bonus: 12 points.) Tj
+T*
+(Route colors can be mixed with wild cards.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 223 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 720 Td
+(Scoring and Timing) Tj
+T*
+(Route length scoring: 1, 2, 4, 7, 10 for lengths 1-5.) Tj
+T*
+(Endgame triggers when the deck has 6 or fewer cards.) Tj
+T*
+(Ties break by remaining credits.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 194 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 720 Td
+(Variants) Tj
+T*
+(Harbor variant adds ferry tokens and storm cards.) Tj
+T*
+(Draft mode uses a 7-card opening hand.) Tj
+T*
+(Solo mode uses a 12-turn timer.) Tj
+T*
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000000573 00000 n 
+0000000699 00000 n 
+0000000972 00000 n 
+0000001098 00000 n 
+0000001342 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1412
+%%EOF

@@ -1,0 +1,3 @@
+Synthetic study results highlight a steady reliability regime above 75% coverage
+and a sharp degradation below 60%. Variance increases with missing data and the
+lowest band exhibits the widest error distribution.

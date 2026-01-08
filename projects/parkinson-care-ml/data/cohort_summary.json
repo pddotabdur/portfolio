@@ -1,0 +1,9 @@
+{
+  "subjects": 240,
+  "controlled": 112,
+  "uncontrolled": 128,
+  "mean_age": 67.1,
+  "median_age": 67.4,
+  "mean_disease_years": 6.05,
+  "mean_led_mg": 880.83
+}

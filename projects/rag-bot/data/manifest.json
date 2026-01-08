@@ -1,0 +1,17 @@
+{
+  "collection": "rag-bot-synthetic",
+  "documents": [
+    {
+      "file": "metro_field_notes.pdf",
+      "title": "Metro Mobility Field Notes",
+      "pages": 3,
+      "summary": "Transit operations notes covering frequency, reliability signals, and sensor data."
+    },
+    {
+      "file": "incident_briefing.pdf",
+      "title": "Emergency Response Briefing: Harbor District",
+      "pages": 2,
+      "summary": "Incident response summary with impact zones, timing, and recovery notes."
+    }
+  ]
+}

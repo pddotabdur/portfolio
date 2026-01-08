@@ -1,0 +1,35 @@
+{
+  "model_type": "logistic_regression",
+  "intercept": -3.2,
+  "threshold": 0.5,
+  "features": [
+    "age",
+    "disease_years",
+    "tremor_score",
+    "bradykinesia_score",
+    "dyskinesia_score",
+    "gait_score",
+    "off_time_hours",
+    "sleep_quality",
+    "adherence_rate",
+    "activity_index",
+    "falls_past_month",
+    "symptom_variability",
+    "med_changes_last_3m"
+  ],
+  "coefficients": {
+    "age": 0.015,
+    "disease_years": 0.06,
+    "tremor_score": 0.55,
+    "bradykinesia_score": 0.6,
+    "dyskinesia_score": 0.35,
+    "gait_score": 0.45,
+    "off_time_hours": 0.35,
+    "sleep_quality": -0.03,
+    "adherence_rate": -2.0,
+    "activity_index": -0.02,
+    "falls_past_month": 0.4,
+    "symptom_variability": 1.2,
+    "med_changes_last_3m": 0.25
+  }
+}

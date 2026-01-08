@@ -1,0 +1,13 @@
+patient_id,prob_uncontrolled,predicted_state,actual_state,triage_flag
+P0001,0.196,controlled,controlled,standard
+P0002,0.725,uncontrolled,uncontrolled,intensified_care
+P0003,0.351,controlled,controlled,standard
+P0004,0.553,uncontrolled,uncontrolled,standard
+P0005,0.387,controlled,controlled,standard
+P0006,0.912,uncontrolled,uncontrolled,intensified_care
+P0007,0.946,uncontrolled,uncontrolled,intensified_care
+P0008,0.929,uncontrolled,uncontrolled,intensified_care
+P0009,0.75,uncontrolled,uncontrolled,intensified_care
+P0010,0.719,uncontrolled,uncontrolled,intensified_care
+P0011,0.8,uncontrolled,uncontrolled,intensified_care
+P0012,0.872,uncontrolled,uncontrolled,intensified_care

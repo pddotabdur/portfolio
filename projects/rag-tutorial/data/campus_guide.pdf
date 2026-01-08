@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 244 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 720 Td
+(Campus Guide: North District) Tj
+T*
+(Library hours: 08:00-22:00.) Tj
+T*
+(Shuttle A interval: 12 minutes.) Tj
+T*
+(Lab access after 18:00 requires badge level 2.) Tj
+T*
+(Parking lots N1-N3 are permit only.) Tj
+T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 221 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 720 Td
+(Campus Guide: South District) Tj
+T*
+(Cafeteria peak window: 12:10-13:40.) Tj
+T*
+(Quiet zones: rooms Q1-Q4.) Tj
+T*
+(Bike racks capacity: 120.) Tj
+T*
+(Shuttle B interval: 15 minutes.) Tj
+T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000541 00000 n 
+0000000667 00000 n 
+0000000938 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1008
+%%EOF

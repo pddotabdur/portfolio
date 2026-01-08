@@ -1,0 +1,8 @@
+{
+  "corpus": "rag-tutorial-synthetic",
+  "documents": 2,
+  "pages": 5,
+  "estimated_chunks": 16,
+  "embedding_provider": "ollama",
+  "retrieval_k": 5
+}

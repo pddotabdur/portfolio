@@ -1,0 +1,8 @@
+{
+  "corpus": "rag-bot-synthetic",
+  "documents": 2,
+  "pages": 5,
+  "estimated_chunks": 18,
+  "embedding_model": "text-embedding-3-small",
+  "retrieval_k": 5
+}

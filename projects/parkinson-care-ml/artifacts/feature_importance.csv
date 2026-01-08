@@ -1,0 +1,14 @@
+feature,abs_weight,weight
+adherence_rate,2.0,-2.0
+symptom_variability,1.2,1.2
+bradykinesia_score,0.6,0.6
+tremor_score,0.55,0.55
+gait_score,0.45,0.45
+falls_past_month,0.4,0.4
+dyskinesia_score,0.35,0.35
+off_time_hours,0.35,0.35
+med_changes_last_3m,0.25,0.25
+disease_years,0.06,0.06
+sleep_quality,0.03,-0.03
+activity_index,0.02,-0.02
+age,0.015,0.015
